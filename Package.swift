@@ -12,7 +12,7 @@ let package = Package(
         .binaryTarget(
             name: "GhosttyKit",
             url: "https://github.com/finnvoor/GhosttyKit/releases/download/nightly/GhosttyKit.xcframework.zip",
-            checksum: "8fa507ce3cf1a9eb6b9c0085af5c40a25ce0041edd80e59ca1e57f1b6023dc99"
+            checksum: "3933a9206fa55b8eb3b72e108c88db2bd8da72df8bf269812366c52f40161d70"
         ),
     ]
 )
